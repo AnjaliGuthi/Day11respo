@@ -1,0 +1,24 @@
+
+.container{
+    border: 2px solid red;
+    display: grid;
+    gap:10px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,100px);
+}
+.item{
+    background-color: chartreuse;
+    padding: 10px;
+}
+.h{
+    grid-column: 1/4;
+}
+.c1{
+    grid-column: 2/4;
+}
+.s{
+    grid-row: 2/4;
+}
+.f{
+    grid-column: 1/4;
+}
